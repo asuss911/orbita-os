@@ -11,7 +11,7 @@ Grafica tutta nuova, 18 temi con nomi di pianeti e stelle, copertine che scorron
 3. Collega l'iPod, apri `Installa Orbita OS.exe` e scegli **Installa Orbita OS**.
 4. Non staccare il cavo finché non compare la conferma.
 
-Windows può mostrare un avviso perché il programma non è firmato. La guida PDF, in 7 lingue, spiega ogni passo.
+Windows può mostrare un avviso perché il programma non è firmato. La guida PDF, in 7 lingue, spiega ogni passo: è nella stessa pagina dello ZIP.
 
 Per togliere Orbita OS, riapri il programma e scegli **Torna al sistema Apple**.
 
@@ -22,7 +22,7 @@ Provato su iPod Video di quinta generazione (A1136, 30 GB). Per gli altri modell
 ## Controllo del file
 
 SHA-256 di `Orbita-OS.zip`:
-`04567B6E97299885A9FEE6FDD3B07AFF1ED43502B4CE9B62D36A71AA3973C5AC`
+`1CFE045D4C60358176FF6465683A8BDF816A0204D1F4078542A257AC7BE19D58`
 
 ## Licenza e crediti
 
