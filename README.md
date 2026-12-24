@@ -1,0 +1,31 @@
+# Orbita OS
+
+**Un sistema nuovo per l'iPod Video, ideato da Gorilla 911.**
+
+Grafica tutta nuova, 18 temi con nomi di pianeti e stelle, copertine che scorrono, preferiti, equalizzatore e salva batteria. La tua musica resta al suo posto e puoi tornare al sistema Apple quando vuoi.
+
+## Installazione
+
+1. Fai una copia della tua musica sul computer.
+2. Scarica [Orbita-OS.zip](https://github.com/asuss911/orbita-os/releases/latest) dalla sezione **Releases** ed estrai tutto in una cartella (serve Windows).
+3. Collega l'iPod, apri `Installa Orbita OS.exe` e scegli **Installa Orbita OS**.
+4. Non staccare il cavo finché non compare la conferma.
+
+Windows può mostrare un avviso perché il programma non è firmato. La guida PDF, in 7 lingue, spiega ogni passo.
+
+Per togliere Orbita OS, riapri il programma e scegli **Torna al sistema Apple**.
+
+## Compatibilità
+
+Provato su iPod Video di quinta generazione (A1136, 30 GB). Per gli altri modelli leggi la guida prima di installare.
+
+## Controllo del file
+
+SHA-256 di `Orbita-OS.zip`:
+`04567B6E97299885A9FEE6FDD3B07AFF1ED43502B4CE9B62D36A71AA3973C5AC`
+
+## Licenza e crediti
+
+Orbita OS è basato su [Rockbox](https://www.rockbox.org), software libero con licenza GNU GPL versione 2 o successiva, e viene distribuito con la stessa licenza, senza alcuna garanzia. Le modifiche di Orbita OS sono in `sorgenti.zip`, dentro lo ZIP.
+
+È un progetto indipendente, non collegato ad Apple. iPod è un marchio di Apple Inc.
