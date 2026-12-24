@@ -17,7 +17,13 @@ Per togliere Orbita OS, riapri il programma e scegli **Torna al sistema Apple**.
 
 ## Compatibilità
 
-Provato su iPod Video di quinta generazione (A1136, 30 GB). Per gli altri modelli leggi la guida prima di installare.
+| iPod | Stato |
+|---|---|
+| iPod Video 5ª generazione, 2005 (A1136) | Compatibile, provato sul modello da 30 GB |
+| iPod Video 5ª generazione, 2006 (A1136) | Compatibile, non ancora provato |
+| iPod Classic, tutti i modelli dal 2007 | In preparazione: gira nel simulatore, non ancora scaricabile |
+
+**Non usare il programma attuale su un iPod Classic**: la versione per il Classic uscirà dopo le prove su un iPod vero.
 
 ## Controllo del file
 
