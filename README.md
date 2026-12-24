@@ -25,6 +25,10 @@ Per togliere Orbita OS, riapri il programma e scegli **Torna al sistema Apple**.
 
 **Non usare il programma attuale su un iPod Classic**: la versione per il Classic uscirà dopo le prove su un iPod vero.
 
+## Problemi?
+
+[Scrivi qui cosa succede](https://github.com/asuss911/orbita-os/issues/new?title=Problema%3A%20&body=Modello%20di%20iPod%20%28scritto%20sul%20retro%29%3A%0A%0ACosa%20stavi%20facendo%3A%0A%0ACosa%20succede%3A%0A%0AMessaggio%20che%20compare%2C%20se%20c%27%C3%A8%3A%0A): indica il modello di iPod e il messaggio che compare. Serve un account GitHub gratuito. La segnalazione è pubblica, quindi non scrivere dati personali.
+
 ## Controllo del file
 
 SHA-256 di `Orbita-OS.zip`:
